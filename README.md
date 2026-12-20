@@ -1,5 +1,7 @@
 # foto foto MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nternet-company-fotofoto-mcp-81699c6f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nternet-company-fotofoto-mcp-81699c6f)
+
 <img src="logo.png" alt="foto foto" width="96" align="right">
 
 Turn your photos or a public iCloud Shared Album into a printed hardcover photo book.
